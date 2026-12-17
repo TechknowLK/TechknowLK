@@ -51,56 +51,56 @@ export default function TeamSection() {
 
 
     const members = [
-        {
-            id: 1,
-            name: "Supun Sulakshana",
-            role: "Software Engineer",
-            experience: "4+ years in Software Engineering",
-            description:
-                "Passionate about IoT, crafting smart solutions that connect devices and enhance lives.",
-            image: supunImg,
-            bgColor: "#33A1E0",
-        },
-        {
-            id: 2,
-            name: "Vihanga Heshan",
-            role: "Software Engineer",
-            experience: "4+ years in Software Engineering",
-            description:
-                "Specializes in backend development, creating robust APIs and efficient server-side solutions.",
-            image: vihangaImg,
-            bgColor: "#33A1E0",
-        },
-        {
-            id: 3,
-            name: "Ravishka Indraji",
-            role: "Software Engineer",
-            experience: "4+ years in Software Engineering ",
-            description:
-                "Expert in full-stack development, creating dynamic web applications with a focus on performance and usability.",
-            image: ravishkaImg,
-            bgColor: "#33A1E0",
-        },
-        {
-            id: 4,
-            name: "Lakshan Maduranga",
-            role: "Software Engineer",
-            experience: "4+ years in IoT and Embedded Systems",
-            description:
-                "Focused on modern web apps, building smooth, scalable user experiences with React and Node.js.",
-            image: lakshanImg,
-            bgColor: "#33A1E0",
-        },
-        {
-            id: 4,
-            name: "Kushan Thiwanka",
-            role: "Sales Engineer",
-            experience: "+5 years in Digital Marketing",
-            description:
-                "Specializes in SEO, content marketing, and social media strategies to boost brand visibility and engagement.",
-            image: kushanImg,
-            bgColor: "#33A1E0",
-        },
+        // {
+        //     id: 1,
+        //     name: "Supun Sulakshana",
+        //     role: "Software Engineer",
+        //     experience: "4+ years in Software Engineering",
+        //     description:
+        //         "Passionate about IoT, crafting smart solutions that connect devices and enhance lives.",
+        //     image: supunImg,
+        //     bgColor: "#33A1E0",
+        // },
+        // {
+        //     id: 2,
+        //     name: "Vihanga Heshan",
+        //     role: "Software Engineer",
+        //     experience: "4+ years in Software Engineering",
+        //     description:
+        //         "Specializes in backend development, creating robust APIs and efficient server-side solutions.",
+        //     image: vihangaImg,
+        //     bgColor: "#33A1E0",
+        // },
+        // {
+        //     id: 3,
+        //     name: "Ravishka Indraji",
+        //     role: "Software Engineer",
+        //     experience: "4+ years in Software Engineering ",
+        //     description:
+        //         "Expert in full-stack development, creating dynamic web applications with a focus on performance and usability.",
+        //     image: ravishkaImg,
+        //     bgColor: "#33A1E0",
+        // },
+        // {
+        //     id: 4,
+        //     name: "Lakshan Maduranga",
+        //     role: "Software Engineer",
+        //     experience: "4+ years in IoT and Embedded Systems",
+        //     description:
+        //         "Focused on modern web apps, building smooth, scalable user experiences with React and Node.js.",
+        //     image: lakshanImg,
+        //     bgColor: "#33A1E0",
+        // },
+        // {
+        //     id: 4,
+        //     name: "Kushan Thiwanka",
+        //     role: "Sales Engineer",
+        //     experience: "+5 years in Digital Marketing",
+        //     description:
+        //         "Specializes in SEO, content marketing, and social media strategies to boost brand visibility and engagement.",
+        //     image: kushanImg,
+        //     bgColor: "#33A1E0",
+        // },
 
     ];
 
