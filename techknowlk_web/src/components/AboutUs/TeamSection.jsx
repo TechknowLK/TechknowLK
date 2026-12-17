@@ -145,9 +145,11 @@ export default function TeamSection() {
                     <DirectorCarousel directors={directors} />
                 </div>
 
-                <div className='w-full mt-5 md:hidden lg:hidden py-5'>
-                    <TeamCarousel members={members} />
-                </div>
+                {members.length > 0 && (
+                    <div className='w-full mt-5 md:hidden lg:hidden py-5'>
+                        <TeamCarousel members={members} />
+                    </div>
+                )}
             </div>
         </div>
     )
